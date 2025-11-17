@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MySajadah - Toko online terpercaya di Indonesia. Belanja sajadah, sarung, dan mukena berkualitas dengan harga terbaik. Gratis ongkir dan COD tersedia."
+    />
+    <meta
+      name="keywords"
+      content="toko online, belanja online, sajadah, sarung, mukena, MySajadah"
+    />
+    <meta name="author" content="MySajadah" />
+    <title>
+      MySajadah - Belanja Online Terpercaya | Menyediakan Alat Ibadah Muslim
+    </title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <nav>
+        <a href="#home" class="logo">
+          <i class="fas fa-store"></i>
+          MySajadah
+        </a>
+        <ul class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="cart-icon" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Selamat Datang di MySajadah</h1>
+        <p>
+          Temukan produk berkualitas dengan harga terbaik. Belanja mudah, cepat,
+          dan terpercaya!
+        </p>
+        <a href="#shop" class="cta-button">
+          <i class="fas fa-shopping-bag"></i> Belanja Sekarang
+        </a>
+      </div>
+    </section>
+
+    <!-- FILTER SECTION -->
+    <section class="filter-section" id="shop">
+      <div class="container">
+        <div class="filter-controls">
+          <button class="filter-btn active" data-category="all">
+            Semua Produk
+          </button>
+       
+          <button class="filter-btn" data-category="Sajadah">
+            Sajadah
+          </button>
+          <button class="filter-btn" data-category="Sarung">
+            Sarung
+          </button>
+          <button class="filter-btn" data-category="Mukena">
+            Mukena
+          </button>
+        </div>
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Cari produk..."
+            aria-label="Cari produk"
+          />
+          <button onclick="searchProducts()">
+            <i class="fas fa-search"></i> Cari
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products-section">
+      <div class="container">
+        <h2 class="section-title">Produk Unggulan</h2>
+        <div class="products-grid" id="productsGrid">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <h2 class="section-title">Tentang MySajadah</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              MySajadah adalah toko online terpercaya yang telah melayani ribuan
+              pelanggan di seluruh Indonesia sejak 2025. Kami berkomitmen untuk
+              menyediakan produk berkualitas tinggi dengan harga yang
+              kompetitif.
+            </p>
+            <p>
+              Dengan berbagai pilihan kategori mulai dari sajadah,
+              sarung, hingga mukena, kami hadir untuk memenuhi
+              kebutuhan belanja online Anda dengan pengalaman yang menyenangkan
+              dan aman.
+            </p>
+            <p>
+              Kepuasan pelanggan adalah prioritas utama kami. Setiap produk
+              dipilih dengan teliti untuk memastikan kualitas terbaik sampai ke
+              tangan Anda.
+            </p>
+          </div>
+        </div>
+        <div class="about-features">
+          <div class="feature-box">
+            <i class="fas fa-shield-alt"></i>
+            <h3>100% Aman</h3>
+            <p>
+              Transaksi aman dan terpercaya dengan sistem pembayaran yang
+              terenkripsi
+            </p>
+          </div>
+          <div class="feature-box">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Pengiriman Cepat</h3>
+            <p>
+              Gratis ongkir untuk pembelian tertentu dengan pengiriman ke
+              seluruh Indonesia
+            </p>
+          </div>
+          <div class="feature-box">
+            <i class="fas fa-headset"></i>
+            <h3>Layanan 24/7</h3>
+            <p>
+              Customer service siap membantu Anda kapan saja untuk pengalaman
+              belanja terbaik
+            </p>
+          </div>
+          <div class="feature-box">
+            <i class="fas fa-undo-alt"></i>
+            <h3>Mudah Retur</h3>
+            <p>Garansi 7 hari untuk pengembalian barang jika tidak sesuai</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div class="contact-item-content">
+                <h3>Alamat</h3>
+                <p>
+                  Jl. Timbul No. 12<br />Jakarta Selatan, DKI Jakarta
+                  161616<br />Indonesia
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div class="contact-item-content">
+                <h3>Telepon</h3>
+                <p>+62 812-9147-4512<br />+62 21-1010-1010</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div class="contact-item-content">
+                <h3>Email</h3>
+                <p>info@MySajadah.id<br />support@MySajadah.id</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div class="contact-item-content">
+                <h3>Jam Operasional</h3>
+                <p>
+                  Senin - Jumat: 09.00 - 18.00 WIB<br />Sabtu: 09.00 - 15.00
+                  WIB<br />Minggu & Libur: Tutup
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <h3 style="margin-bottom: 1.5rem; color: var(--dark-color)">
+              Kirim Pesan
+            </h3>
+            <form id="contactForm" onsubmit="handleContactSubmit(event)">
+              <div class="form-group">
+                <label for="name">Nama Lengkap</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder="Masukkan nama Anda"
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder="nama@gmail.com"
+                />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subjek</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  placeholder="Subjek pesan"
+                />
+              </div>
+              <div class="form-group">
+                <label for="message">Pesan</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  required
+                  placeholder="Tulis pesan Anda di sini..."
+                ></textarea>
+              </div>
+              <button type="submit" class="submit-btn">
+                <i class="fas fa-paper-plane"></i> Kirim Pesan
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-modal-content">
+        <div class="cart-modal-header">
+          <h2><i class="fas fa-shopping-cart"></i> Keranjang Belanja</h2>
+          <span class="close-modal" onclick="toggleCart()">&times;</span>
+        </div>
+        <div id="cartItemsContainer">
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Tentang MySajadah</h3>
+          <p>
+            MySajadah adalah toko online terpercaya yang menyediakan berbagai
+            produk berkualitas dengan harga terbaik.
+          </p> <!-- Hanya rekayasa -->
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Instagram"  
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://wa.me/6281291474512" aria-label="WhatsApp"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Tautan Cepat</h3>
+          <ul>
+            <li><a href="#about">Tentang Kami</a></li>
+            <li><a href="#contact">Kontak</a></li>
+            <li><a href="#">Cara Belanja</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Kebijakan</h3>
+          <ul>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+            <li><a href="#">Kebijakan Pengembalian</a></li>
+            <li><a href="#">Metode Pembayaran</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Kontak Kami</h3>
+          <ul>
+            <li><i class="fas fa-envelope"></i> info@MySajadah.id</li>
+            <li><i class="fas fa-phone"></i> +62 812-9147-4512</li>
+            <li><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 MySajadah.id - Semua Hak Dilindungi</p>
+      </div>
+    </footer>
+
+    <!-- NOTIFICATION -->
+    <div class="notification" id="notification">
+      <i class="fas fa-check-circle"></i> Produk berhasil ditambahkan ke
+      keranjang!
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
