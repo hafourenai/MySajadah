@@ -44,43 +44,49 @@ $order = $result->fetch_assoc();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Detail Pesanan</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: #f5f5f5;
-            padding: 20px;
+            background: linear-gradient(rgba(26, 51, 42, 0.5), rgba(26, 51, 42, 0.5)), url('bg.jpg') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            padding: 40px 20px;
         }
         .container {
             max-width: 800px;
             margin: 0 auto;
             background: white;
             padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            box-shadow: var(--card-shadow);
         }
         h1 {
-            color: #FF6B6B;
+            color: var(--primary-color);
             margin-bottom: 30px;
             text-align: center;
         }
         .btn-back {
             display: inline-block;
             margin-bottom: 20px;
-            padding: 10px 20px;
-            background: #4ECDC4;
-            color: white;
+            padding: 10px 24px;
+            background: white;
+            color: var(--primary-color);
             text-decoration: none;
-            border-radius: 5px;
+            border-radius: 50px;
+            border: 1px solid var(--primary-color);
+            font-weight: 600;
+            transition: all 0.3s;
         }
         .btn-back:hover {
-            background: #3db5ad;
+            background: var(--primary-color);
+            color: white;
         }
         .info-box {
             background: #f8f9fa;
             padding: 20px;
             border-radius: 8px;
             margin-bottom: 20px;
+            border: 1px solid #eee;
         }
         .info-row {
             padding: 10px 0;
@@ -99,10 +105,10 @@ $order = $result->fetch_assoc();
         }
         .status {
             display: inline-block;
-            padding: 5px 15px;
+            padding: 6px 12px;
             border-radius: 20px;
             font-size: 14px;
-            font-weight: bold;
+            font-weight: 600;
             text-transform: uppercase;
         }
         .status-pending { background: #fff3cd; color: #856404; }
@@ -112,7 +118,7 @@ $order = $result->fetch_assoc();
         .total {
             font-size: 24px;
             font-weight: bold;
-            color: #FF6B6B;
+            color: var(--primary-color);
         }
     </style>
 </head>
